@@ -1,0 +1,20 @@
+[
+    {
+        "name" : "shadab",
+        "class" : "12",
+        "age" : "17"
+    },
+
+    {
+        "name" : "nouman",
+        "class" : "12",
+        "age" : "19"
+    },
+
+    {
+        "name" : "salman",
+        "class" : "11",
+        "age" : "20"
+
+    }
+]
