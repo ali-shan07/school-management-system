@@ -1,0 +1,36 @@
+[
+    {
+    "name": "ali",
+    "class": "10",
+    "age": "16"
+  },
+  {
+    "name": "zain",
+    "class": "11",
+    "age": "17"
+  },
+  {
+    "name": "shan",
+    "class": "12",
+    "age": "17"
+  },
+
+  {
+        "name" : "shadab",
+        "class" : "12",
+        "age" : "17"
+    },
+
+    {
+        "name" : "nouman",
+        "class" : "12",
+        "age" : "19"
+    },
+
+    {
+        "name" : "salman",
+        "class" : "11",
+        "age" : "20"
+
+    }
+]
